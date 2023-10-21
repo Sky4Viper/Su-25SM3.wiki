@@ -9,6 +9,9 @@
 ![Folder Structure](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/folder_structure.png)
 
 5. Place "Su-25" folder inside your "Aircraft" addons folder
+
+![Varian selection](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/variant_selection.png)
+
 6. Launch flightgear, find su-25, an select "Su-25SM3" variant from the drop down menu
 
 ## Russian
