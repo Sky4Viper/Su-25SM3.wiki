@@ -6,13 +6,13 @@
 3. Make sure the folder is named just "Su-25" (github usually calls it "Su-25SM3-main")
 4. Make sure there is no another "Su-25" folder inside (sometimes zipped archive creates a folder inside of a folder). Inside "Su-25" folder must be other folders like "Nasal", "Model", "Sounds" etc.
 
-![Folder Structure](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/folder_structure.png)
-
 5. Place "Su-25" folder inside your "Aircraft" addons folder
 
-![Varian selection](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/variant_selection.png)
+![Folder Structure](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/folder_structure.png)
 
 6. Launch flightgear, find su-25, an select "Su-25SM3" variant from the drop down menu
+
+![Varian selection](https://github.com/Sky4Viper/Su-25SM3/blob/master/gui/Previews/variant_selection.png)
 
 ## Russian
 1. Скачать
